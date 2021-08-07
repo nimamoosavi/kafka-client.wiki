@@ -8,7 +8,7 @@ The library works with Java 8+, cost framework 1.0.1+
 
 ## Structure
 
-![kafka](images/kafka.png "kafka")
+[[images/kafka.png |"kafka"]]
 
 - [kafkaConsumer](KafkaConsumer)
 - [kafkaProducer](KafkaProducer)
