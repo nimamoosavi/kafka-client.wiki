@@ -1,9 +1,9 @@
 ### this project use for connect to kafka with tcp protocol and produce and consume data and implement by spring framework
 
 ### Requirements
-The library works with Java 8+, ladder framework 1.0.1+
+The library works with Java 8+, ladder Core 1.0.1+
 
-## [FrameWork](https://github.com/nimamoosavi/core/wiki)
+## [Core](https://github.com/nimamoosavi/core/wiki)
 
 
 ## Structure
